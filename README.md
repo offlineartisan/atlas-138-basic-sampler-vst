@@ -1,10 +1,16 @@
 # atlas-138-basic-sampler-vst
 
-8-pad polyphonic VST3 sampler written from scratch with hand-rolled COM vtables — no JUCE, no SDK, no nih-plug
+**Eight pads** · Trigger slices or a multisample kit from eight pads.
+
+![Atlas 138 Eight pads CLAP editor with Bank, Tune, Choke and Velocity controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [codenamegary/basic-sampler-vst](https://github.com/codenamegary/basic-sampler-vst) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 8-pad polyphonic VST3 sampler written from scratch with hand-rolled COM vtables — no JUCE, no SDK, no nih-plug
 
 ## Download (Linux & macOS CLAP)
 
