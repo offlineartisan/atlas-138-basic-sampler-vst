@@ -1,6 +1,6 @@
 [package]
 name = "atlas-138-basic-sampler-vst"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "8-pad polyphonic VST3 sampler written from scratch with hand-rolled COM vtables — no JUCE, no SDK, no nih-plug"
